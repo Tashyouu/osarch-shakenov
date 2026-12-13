@@ -1,0 +1,2 @@
+shakenov@lab01-shakenov:~$ shellcheck /tmp/bandit.sh; echo "exit: $?"
+exit: 0

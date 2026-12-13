@@ -1,0 +1,3 @@
+shakenov@lab01-shakenov:~$ /tmp/bandit.sh; echo "exit: $?"
+Error: expected exactly one argument. Usage: /tmp/bandit.sh <level>
+exit: 1
