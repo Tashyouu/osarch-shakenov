@@ -1,6 +1,6 @@
 # Lab 8 - Bandit 0–12, and my first bash script
 
-Pair: Shakenov / PARTNER_SURNAME · Driver first half: DRIVER_SURNAME  
+Pair: None · Driver first half: Tamerlan Shakenov (Me)
 Machine: HP Victus 16-e0xxx (AMD Ryzen 7 5800H, 32 GB RAM), Windows 10 Pro host; Ubuntu Server 26.04.1 LTS guest in VMware Workstation Pro  
 Date: 13.12.2026
 
@@ -80,6 +80,6 @@ It makes three checks before connecting, and each failure prints a message to st
 
 ## Evidence
 
-- [evidence/script-run-level-5.txt](evidence/script-run-level-5.txt) — the script connecting as `bandit5`
-- [evidence/script-run-no-argument.txt](evidence/script-run-no-argument.txt) — the refusal and its exit code
-- [evidence/shellcheck-clean.txt](evidence/shellcheck-clean.txt) — ShellCheck with no findings
+- [evidence/script-run-level-5.txt](evidence/script-run-level-5.txt) - the script connecting as `bandit5`
+- [evidence/script-run-no-argument.txt](evidence/script-run-no-argument.txt) - the refusal and its exit code
+- [evidence/shellcheck-clean.txt](evidence/shellcheck-clean.txt) - ShellCheck with no findings
