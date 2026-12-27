@@ -1,0 +1,5 @@
+===== Q1: sc stop /? =====  
+[SC] OpenService FAILED 123:
+
+The filename, directory name, or volume label syntax is incorrect.
+
