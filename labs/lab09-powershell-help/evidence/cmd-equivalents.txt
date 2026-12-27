@@ -1,5 +1,29 @@
-===== Q1: sc stop /? =====  
+===== Q1: sc stop /? =====
 [SC] OpenService FAILED 123:
 
 The filename, directory name, or volume label syntax is incorrect.
 
+(Note: `sc stop` treats `/?` as a service name rather than a help switch.
+Using `sc /?` or `net help stop` displays the actual help.)
+
+===== Q1: net help stop =====
+The syntax of this command is:
+
+NET STOP
+service
+
+NET STOP stops Windows services.
+(No -Force equivalent to force-stop dependent services is documented.)
+
+===== Q2 & Q3: dir /? =====
+Displays a list of files and subdirectories in a directory.
+
+DIR [drive:][path][filename] [/A[[:]attributes]] [/S]
+
+  /A          Displays files with specified attributes.
+  attributes   D  Directories                R  Read-only files
+               H  Hidden files               A  Files ready for archiving
+               S  System files               I  Not content indexed files
+               L  Reparse Points             O  Offline files
+               -  Prefix meaning not
+  /S          Displays files in specified directory and all subdirectories.
