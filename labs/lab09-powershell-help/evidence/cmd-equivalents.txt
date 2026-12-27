@@ -6,6 +6,27 @@ The filename, directory name, or volume label syntax is incorrect.
 (Note: `sc stop` treats `/?` as a service name rather than a help switch.
 Using `sc /?` or `net help stop` displays the actual help.)
 
+===== Q1: sc /? =====
+DESCRIPTION:
+        SC is a command line program used for communicating with the
+        Service Control Manager and services.
+USAGE:
+        sc <server> [command] [service name] <option1> <option2>...
+
+        The option <server> has the form "\\ServerName"
+        Further help on commands can be obtained by typing: "sc [command]"
+        Commands:
+          query-----------Queries the status for a service, or
+                          enumerates the status for types of services.
+          queryex---------Queries the extended status for a service, or
+                          enumerates the status for types of services.
+          start-----------Starts a service.
+          pause-----------Sends a PAUSE control request to a service.
+          interrogate-----Sends an INTERROGATE control request to a service.
+          continue--------Sends a CONTINUE control request to a service.
+          stop------------Sends a STOP request to a service.
+          ...
+
 ===== Q1: net help stop =====
 The syntax of this command is:
 
@@ -18,7 +39,8 @@ NET STOP stops Windows services.
 ===== Q2 & Q3: dir /? =====
 Displays a list of files and subdirectories in a directory.
 
-DIR [drive:][path][filename] [/A[[:]attributes]] [/S]
+DIR [drive:][path][filename] [/A[[:]attributes]] [/B] [/C] [/D] [/L] [/N]
+  [/O[[:]sortorder]] [/P] [/Q] [/R] [/S] [/T[[:]timefield]] [/W] [/X] [/4]
 
   /A          Displays files with specified attributes.
   attributes   D  Directories                R  Read-only files
@@ -27,3 +49,8 @@ DIR [drive:][path][filename] [/A[[:]attributes]] [/S]
                L  Reparse Points             O  Offline files
                -  Prefix meaning not
   /S          Displays files in specified directory and all subdirectories.
+  ...
+
+(Found /S for recursive listing and /A:H (or /AH) for hidden files.
+There is no single switch equivalent to PowerShell's -Force that shows
+both hidden and system files together without knowing attribute letters.)
